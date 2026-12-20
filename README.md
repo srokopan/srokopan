@@ -1,7 +1,7 @@
 ### Hi there 👋 
 ### I am Spyros and I am based in Athens, Greece.
 
-🔭 I’m currently working at [Netcompany - Intrasoft](https://www.netcompany-intrasoft.com/) as a Software Engineer.
+🔭 I’m currently working at [Netcompany](https://www.netcompany.com) as a Software Engineer.
 
 ⚡ [LinkedIn Profile](https://www.linkedin.com/in/spyros-rokopanos)
 
