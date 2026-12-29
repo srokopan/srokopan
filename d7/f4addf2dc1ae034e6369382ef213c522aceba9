@@ -1,0 +1,25 @@
+assets/mountain.svg
+  s_c89b98d4e49ba6::t_20f70638119ecb 2-3
+assets/java.svg
+  s_c89b98d4e49ba6::t_85350dd8086c1d 2-3
+assets/work.svg
+  s_c89b98d4e49ba6::t_1ffb472303dd40 2-3
+assets/terminal.svg
+  s_c89b98d4e49ba6::t_9ecbb1a331207f 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d7f4addf2dc1ae034e6369382ef213c522aceba9",
+  "prompts": {},
+  "sessions": {
+    "s_c89b98d4e49ba6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "50bc7df8-39d5-4fdf-a749-3ffda0470d92",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "srokopanos <spyridon.rokopanos@netcompany-intrasoft.com>"
+    }
+  }
+}
