@@ -14,5 +14,4 @@
 
 ### 🚀 About me
 
-- 🔭 Currently working as a **Software Engineer** at [Netcompany](https://www.netcompany.com)
-- 🇬🇷 Based in Athens, Greece
+- Currently working as a **Software Engineer** at [Netcompany](https://www.netcompany.com)
