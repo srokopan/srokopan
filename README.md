@@ -1,21 +1,18 @@
-### Hi there 👋 
-### I am Spyros and I am based in Athens, Greece.
+<div align="center">
 
-🔭 I’m currently working at [Netcompany](https://www.netcompany.com) as a Software Engineer.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Spyros%20Rokopanos&fontSize=42&fontAlignY=35" alt="Spyros Rokopanos" width="100%" />
 
-⚡ [LinkedIn Profile](https://www.linkedin.com/in/spyros-rokopanos)
+### Hi there 👋 I'm Spyros
 
-<!--
-**srokopan/srokopan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer** · 📍 Athens, Greece
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/spyros-rokopanos)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### 🚀 About me
+
+- 🔭 Currently working as a **Software Engineer** at [Netcompany](https://www.netcompany.com)
+- 🇬🇷 Based in Athens, Greece
