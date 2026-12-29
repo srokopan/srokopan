@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a57469,50:a04b5b,100:82495c&height=180&section=header&text=Spyros%20Rokopanos&fontSize=42&fontAlignY=35" alt="Spyros Rokopanos" width="100%" />
+<img src="assets/banner.svg" alt="Spyros Rokopanos" width="100%" />
 
 ### Hi there 👋 I'm Spyros
 
@@ -12,14 +12,14 @@
 
 ---
 
-### 🚀 About me
+### About me
 
-- 🔭 Currently working as a **Software Engineer** at [Netcompany](https://www.netcompany.com)
-- ☕ Building enterprise applications, mainly with **Java**, across backend and frontend
-- 🤖 These days I do most of my development with **Claude Code**
-- 🏃 Off the keyboard, I'm an **ultra runner** with a love for long distances
+<p><img src="assets/work.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Currently working as a <strong>Software Engineer</strong> at <a href="https://www.netcompany.com">Netcompany</a></p>
+<p><img src="assets/java.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Building enterprise applications, mainly with <strong>Java</strong>, across backend and frontend</p>
+<p><img src="assets/terminal.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;These days I do most of my development with <strong>Claude Code</strong></p>
+<p><img src="assets/mountain.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Off the keyboard, I'm an <strong>ultra runner</strong> with a love for long distances</p>
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Backend**
 
