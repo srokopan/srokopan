@@ -17,6 +17,7 @@
 - 🔭 Currently working as a **Software Engineer** at [Netcompany](https://www.netcompany.com)
 - ☕ Building enterprise applications, mainly with **Java**, across backend and frontend
 - 🤖 These days I do most of my development with **Claude Code**
+- 🏃 Off the keyboard, I'm an **ultra distance runner** with a love for long distances
 
 ### 🛠️ Tech Stack
 
