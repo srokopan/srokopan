@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Spyros%20Rokopanos&fontSize=42&fontAlignY=35" alt="Spyros Rokopanos" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a57469,50:a04b5b,100:82495c&height=180&section=header&text=Spyros%20Rokopanos&fontSize=42&fontAlignY=35" alt="Spyros Rokopanos" width="100%" />
 
 ### Hi there 👋 I'm Spyros
 
