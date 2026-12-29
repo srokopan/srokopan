@@ -1,0 +1,19 @@
+README.md
+  s_5cf57c7ed2e08c::t_2aface097259d8 17-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cc98d5505e94aa7ff918b395f16fce15313174ce",
+  "prompts": {},
+  "sessions": {
+    "s_5cf57c7ed2e08c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5cf57c7ed2e08c",
+        "model": "unknown"
+      },
+      "human_author": "srokopanos <spyridon.rokopanos@netcompany-intrasoft.com>"
+    }
+  }
+}
