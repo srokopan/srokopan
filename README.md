@@ -14,10 +14,10 @@
 
 ### About me
 
-<p><img src="assets/work.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Currently working as a <strong>Software Engineer</strong> at <a href="https://www.netcompany.com">Netcompany</a></p>
-<p><img src="assets/java.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Building enterprise applications, mainly with <strong>Java</strong>, across backend and frontend</p>
-<p><img src="assets/terminal.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;These days I do most of my development with <strong>Claude Code</strong></p>
-<p><img src="assets/mountain.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Off the keyboard, I'm an <strong>ultra runner</strong> with a love for long distances</p>
+<p><img src="assets/work-dark.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Currently working as a <strong>Software Engineer</strong> at <a href="https://www.netcompany.com">Netcompany</a></p>
+<p><img src="assets/java-dark.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Building enterprise applications, mainly with <strong>Java</strong>, across backend and frontend</p>
+<p><img src="assets/terminal-dark.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;These days I do most of my development with <strong>Claude Code</strong></p>
+<p><img src="assets/mountain-dark.svg" width="36" height="36" align="absmiddle" alt="">&nbsp;&nbsp;Off the keyboard, I'm an <strong>ultra runner</strong> with a love for long distances</p>
 
 ### Tech Stack
 
