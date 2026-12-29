@@ -6,7 +6,7 @@
 
 **Software Engineer** · 📍 Athens, Greece
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/spyros-rokopanos)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/spyros-rokopanos)
 
 </div>
 
