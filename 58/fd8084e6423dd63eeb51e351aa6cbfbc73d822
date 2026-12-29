@@ -1,0 +1,25 @@
+assets/java.svg
+  s_a4afc9973da4a8::t_d5926dc0add824 2-3
+assets/mountain.svg
+  s_a4afc9973da4a8::t_0aa07405b68f97 2-3
+assets/terminal.svg
+  s_a4afc9973da4a8::t_f5fb8ef4aa3e6a 2-3
+assets/work.svg
+  s_a4afc9973da4a8::t_be115a69c6ca15 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "58fd8084e6423dd63eeb51e351aa6cbfbc73d822",
+  "prompts": {},
+  "sessions": {
+    "s_a4afc9973da4a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_a4afc9973da4a8",
+        "model": "unknown"
+      },
+      "human_author": "srokopanos <spyridon.rokopanos@netcompany-intrasoft.com>"
+    }
+  }
+}
