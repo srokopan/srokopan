@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Spyros Rokopanos" width="100%" />
-
 ### Hi there 👋 I'm Spyros
 
 **Software Engineer** · 📍 Athens, Greece
