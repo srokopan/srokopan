@@ -35,7 +35,8 @@
 
 **Data & DevOps**
 
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNC41IiByeD0iOSIgcnk9IjMuNSIvPjxwYXRoIGQ9Ik0zIDcuNWMwIDQuNyAxOCA0LjcgMTggMHY0YzAgNC43LTE4IDQuNy0xOCAwek0zIDE0LjUwMGMwIDQuNyAxOCA0LjcgMTggMHY1YzAgNC43LTE4IDQuNy0xOCAweiIvPjwvc3ZnPg%3D%3D)![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNC41IiByeD0iOSIgcnk9IjMuNSIvPjxwYXRoIGQ9Ik0zIDcuNWMwIDQuNyAxOCA0LjcgMTggMHY0YzAgNC43LTE4IDQuNy0xOCAwek0zIDE0LjUwMGMwIDQuNyAxOCA0LjcgMTggMHY1YzAgNC43LTE4IDQuNy0xOCAweiIvPjwvc3ZnPg%3D%3D)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
